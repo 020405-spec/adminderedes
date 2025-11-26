@@ -1,0 +1,7 @@
+.navbar-brand img {
+    width: 120px;   /* ajuste o tamanho da logo */
+    height: auto;
+}
+.textarea-imputAvaliacao{
+    resize: none;
+}
